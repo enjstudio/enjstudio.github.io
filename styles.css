@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  --ink:#29382e; --muted:#59665b; --green:#4f694b; --line:#e0e5db; --paper:#fffefa;
+  --wash:#f5f5ed; --rose:#f1dfdf;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#36543c;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #79966c;outline-offset:4px}
+.wrap{width:min(100% - 40px,1040px);margin-inline:auto}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.02em;color:var(--ink)}
+.mark{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:var(--green);color:white;font-family:Georgia,serif;font-size:21px}
+nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;font-size:.9rem;color:var(--muted)}
+nav a:hover,nav a[aria-current=page]{color:var(--green);text-decoration:underline}
+.hero{padding:84px 0 44px}
+.hero-inner{background:var(--wash);border:1px solid var(--line);border-radius:30px;padding:clamp(28px,6vw,72px);display:grid;grid-template-columns:1.4fr .75fr;align-items:center;gap:36px}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,5.5vw,4.7rem);font-weight:400;line-height:1.08;letter-spacing:-.045em;margin-bottom:20px}
+h2{font-weight:650;line-height:1.35;letter-spacing:-.025em}
+.lede{font-size:1.13rem;color:var(--muted);max-width:46ch}
+.eyebrow{color:var(--green);letter-spacing:.12em;text-transform:uppercase;font-size:.76rem;font-weight:700;margin-bottom:12px}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:12px;text-decoration:none;background:var(--green);color:#fff;font-weight:650}
+.button.secondary{background:transparent;border:1px solid #bbc8b8;color:var(--ink)}
+.button:hover{filter:brightness(.94)}
+.app-art{border:1px solid #e1d8ce;background:linear-gradient(135deg,#fff7ef,#e9eee1);border-radius:24px;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px}
+.app-art .plant{font-size:clamp(65px,10vw,104px);line-height:1.2}
+.app-art strong{font-size:1.35rem;color:var(--green)}
+.app-art span.status{font-size:.82rem;color:var(--muted)}
+.features{padding:12px 0 68px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{border:1px solid var(--line);border-radius:18px;padding:24px}
+.feature h2{font-size:1.08rem;margin-bottom:7px}
+.feature p{color:var(--muted);margin:0;font-size:.95rem}
+.doc{width:min(100% - 40px,780px);margin:64px auto 80px}
+.doc h1{font-size:clamp(2.35rem,5vw,3.6rem)}
+.doc h2{font-size:1.34rem;margin-top:36px;margin-bottom:12px}
+.doc h3{font-size:1.05rem;margin-top:24px;margin-bottom:8px}
+.doc p,.doc li{color:#424d44}
+.doc ul{padding-left:24px}
+.doc li{margin-bottom:7px}
+.doc .date{font-size:.93rem;color:var(--muted);padding-bottom:18px;border-bottom:1px solid var(--line)}
+.note{background:var(--wash);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:22px 0}
+.note p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:25px 0}
+.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{overflow-wrap:anywhere}
+.doc a{overflow-wrap:anywhere}
+@media(max-width:680px){.header-inner{gap:12px;padding:16px 0}nav{gap:15px}.hero{padding:32px 0 28px}.hero-inner{grid-template-columns:1fr;gap:26px;border-radius:22px}.app-art{aspect-ratio:auto;min-height:220px}.features{grid-template-columns:1fr;padding-bottom:36px;gap:12px}.feature{padding:20px}.doc{margin-top:40px;margin-bottom:50px}.footer-inner{flex-direction:column}}
